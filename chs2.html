@@ -1,0 +1,95 @@
+          <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartGrade System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+      <nav class="navbar">
+            <a href="#" class="logo"></a>
+            <div class="nav-links">
+                <ul>
+                    <li class="box">
+                    <li><a href="3rd.html">Subjects</a></li>
+                    <li><a href="finalgrade.html">Final Grades</a></li>
+                    <li><a href="academicaward.html">Academic Award</a></li>
+                    <li><a href="login.html">Logout</a></li>
+                    </li>
+                </ul>
+            </div>
+            <img src="pics/hamburger.png" alt=" Menu" class="menu-icon">
+        </nav>
+    
+    <header></header>
+
+        <div class="upper-box"></div>
+            <div></div>
+<div class="top-container">
+  <div class="top">
+    <div class="logo">
+      <img src="pics/PWU LOGO.png" alt="PWU Logo">
+      <div class="logo-text">
+        Philippine Women’s University<br>
+        <small>SmartGrade System</small>
+      </div>
+      </div>
+    </div>
+    </div>
+
+<style>
+</style>
+</head>
+
+<body>
+<div class="card">
+    <h3 style="color: #eee;font-family: Times New Roman, sans-serif; font-size: 20px;">COMPUTER HARDWARE SERVICING</h3> 
+    <h5>Mr. Luizzi Co</h5>
+    <h5>Monday 9:00-12:30</h5>
+
+    <table>
+        <tr>
+            <th>WRITTEN<br>WORKS</th>
+            <th>PERFORMANCE<br>TASK</th>
+            <th>QUARTERLY<br>EXAM</th>
+        </tr>
+
+        <tr>
+            <td><h4 class="ww">10</h4></td>
+            <td><h4 class="pt">99</h4></td>
+            <td rowspan="4"><h4 class="qe">45</h4></td>
+        </tr>
+        <tr>
+            <td><h4 class="ww">15</h4></td>
+            <td><h4 class="pt">99</h4></td>
+        </tr>
+        <tr>
+            <td><h4 class="ww">20</h4></td>
+            <td><h4 class="pt"></h4></td>
+        </tr>
+        <tr>
+            <td><h4 class="ww">15</h4></td>
+            <td><h4 class="pt"></h4></td>
+        </tr>
+    </table>
+    <div class="container">
+  <button id="showGrade" class="top-box">
+    QUARTERLY FINAL GRADE
+  </button>
+
+  <div id="finalGrade" class="bottom-box">
+    0.00
+  </div>
+</div>
+</div>
+<script>
+  document.getElementById("showGrade").addEventListener("click", function () {
+    let grade = 98.00;
+
+    document.getElementById("finalGrade").textContent = grade;
+  });
+</script>
+</body>
+</html>
